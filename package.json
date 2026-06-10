@@ -1,0 +1,25 @@
+{
+  "name": "garnet-panel-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Control-plane API for the garnet panel: tenant namespaces, container deploys, git builds.",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11.0.2",
+    "bcryptjs": "^3.0.2",
+    "fastify": "^5.3.2",
+    "jose": "^6.0.10",
+    "pg": "^8.15.6"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/pg": "^8.11.14",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
